@@ -18,3 +18,9 @@
 * The nw [win-capture](https://github.com/nwjs/nw.js/wiki/Window#windowcapturepagecallback--image_format-config_object-) is a capture of the page, however to get a fullscreen capture we need to get the tab in fullscreen. However the window transparent and fullscreen don't work together, so we turned back and use getUserMedia to capture the first frame of screen using the [screenApi](https://github.com/nwjs/nw.js/wiki/Screen#screenchoosedesktopmedia-array-of-desktopcapturesourcetype-sources-function-callback) and then using canvas to crop it into an image. Next we deploy [cropper](https://github.com/fengyuanchen/cropper/) jquery plugin to finish the cropping action.
 
 * On Mac, one menu item (created by new Menu.item) can only be appended to one menu compared to Windows. So every contextmenu generated now is a new one and we made a protection of memory leakage for a better performance.
+
+## 05/08/2015 - Backend Cron and Mac OS Bug
+
+* Using [node-cron](https://github.com/ncb000gt/node-cron), we are able to make the server clean itself every one hour. Now, all the files uploaded to MindDrop server are cleaned after two days, both from database and hard disk.
+
+* On Mac, using the [screenApi](https://github.com/nwjs/nw.js/wiki/Screen#screenchoosedesktopmedia-array-of-desktopcapturesourcetype-sources-function-callback) is somewhat different from Windows, the screenId is different from Windows, a os specific configuration needs to be set for this.
