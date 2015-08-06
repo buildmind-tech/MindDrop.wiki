@@ -24,3 +24,9 @@
 * Using [node-cron](https://github.com/ncb000gt/node-cron), we are able to make the server clean itself every one hour. Now, all the files uploaded to MindDrop server are cleaned after two days, both from database and hard disk.
 
 * On Mac, using the [screenApi](https://github.com/nwjs/nw.js/wiki/Screen#screenchoosedesktopmedia-array-of-desktopcapturesourcetype-sources-function-callback) is somewhat different from Windows, the screenId is different from Windows, a os specific configuration needs to be set for this.
+
+## 06/08/2015 - Web-Page Download and Add Upload Limit
+
+* Add a basic download interface (Basically nothing but an 'a' tag for auto trigger download)
+
+* Add upload limitation of single file to 20M. In the future, limitation will be based on users (.e.g 2G per User per month for free plan).
