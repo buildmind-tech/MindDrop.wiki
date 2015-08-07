@@ -30,3 +30,9 @@
 * Add a basic download interface (Basically nothing but an 'a' tag for auto trigger download)
 
 * Add upload limitation of single file to 20M. In the future, limitation will be based on users (.e.g 2G per User per month for free plan).
+
+## 07/08/2015 - Folder Compression and File Dialog
+
+* Add support for folder drop, when folder is dropped it will be zipped using the [node-archiver](https://github.com/archiverjs/node-archiver) then uploaded.
+
+* Add a file dialog button at contextMenu, one for file and one for folder.
