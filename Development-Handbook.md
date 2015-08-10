@@ -36,3 +36,9 @@
 * Add support for folder drop, when folder is dropped it will be zipped using the [node-archiver](https://github.com/archiverjs/node-archiver) then uploaded.
 
 * Add a file dialog button at contextMenu, one for file and one for folder.
+
+## 10/08/2015 - Socket Tunnel and Screen Sharing
+
+* Add support for screen sharing built on top of [WebRTC](http://www.webrtc.org/) APIs. Now people are able to start to share-screen and share a link to friends. Friends are able to view this link on webrtc supportable browsers.
+
+* Add socket tunnel for currently webrtc usage and future functions.
