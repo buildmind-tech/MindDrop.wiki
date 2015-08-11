@@ -42,3 +42,9 @@
 * Add support for screen sharing built on top of [WebRTC](http://www.webrtc.org/) APIs. Now people are able to start to share-screen and share a link to friends. Friends are able to view this link on webrtc supportable browsers.
 
 * Add socket tunnel for currently webrtc usage and future functions.
+
+## 11/08/2015 - Menu-item Icon rendering and Recent-Item deletion
+
+* Thanks to [TonyChol](https://github.com/TonyChol), his icons bring life and color to the app.
+
+* The recent-item list is now alterable using the "delete" subitem. A second release together with Mac Version will out soon.
