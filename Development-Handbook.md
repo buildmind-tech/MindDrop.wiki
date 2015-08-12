@@ -48,3 +48,9 @@
 * Thanks to [TonyChol](https://github.com/TonyChol), his icons bring life and color to the app.
 
 * The recent-item list is now alterable using the "delete" subitem. A second release together with Mac Version will out soon.
+
+## 12/08/2015 - User system and socket.io in node
+
+* User system is all ready and now every user has 2G free space with 5 days long storage. When user is not logged in or out of space, uploads will fail, however the screen sharing is always free and ready.
+
+* Socket.io itself creates bug when running in window contexts, now it is used in node context as node modules that lives through different windows. Beta version will be out today
