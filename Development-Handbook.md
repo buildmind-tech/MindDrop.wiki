@@ -60,3 +60,7 @@
 * Fixed few bugs in release
 
 * Add about page. Thanks Yummy Yang.
+
+## 14/08/2015 - Stable versioning and debugging.
+
+* Since the current release of MindDrop fulfilled the basic function and stability for daily usage, the update frequency is going to lengthen to weekly
