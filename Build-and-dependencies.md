@@ -18,3 +18,7 @@ at the root directory.
 
 [socket-io-client](https://github.com/socketio/socket.io-client) is firstly considered to use in the browser context. However, crash happened frequently because of the separation of context in current version of nw (as issue [#4](https://github.com/buildmind-tech/MindDrop/issues/4) stated). We switched to node context usage now.
 
+# Express and body-parser
+
+[Express](https://github.com/strongloop/express) and its formerly built-in module [body-parser](https://github.com/expressjs/body-parser) is used for local server port opening and http traffic detecting and handling. It is integrated for easy intranet file and message sending.
+
