@@ -64,3 +64,11 @@
 ## 14/08/2015 - Stable versioning and debugging.
 
 * Since the current release of MindDrop fulfilled the basic function and stability for daily usage, the update frequency is going to lengthen to weekly
+
+## 20/08/2015 - Note Support and Local Server
+
+* Note sending support added, it is designed for work settings, where people send notes through intranet ip addresses.
+
+* Now whenever MindDrop is running, a port will be opened for it to receive notices ( Default port:10087, no cloud server needed).
+
+* In the future, multi-office connection will be a priced option since it needs server support.
