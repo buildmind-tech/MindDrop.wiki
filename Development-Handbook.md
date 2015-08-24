@@ -72,3 +72,11 @@
 * Now whenever MindDrop is running, a port will be opened for it to receive notices ( Default port:10087, no cloud server needed).
 
 * In the future, multi-office connection will be a priced option since it needs server support.
+
+## 24/08/2015 - Mobile and Web Development online
+
+* Web App for MindDrop will be mainly based on viewing and downloading files, implementing current web pages jumped from MindDrop Desktop
+
+* Mobile will include upload of photos and videos and surely viewing of files. IM functions and desktop view are also listed since the rtc is spreading inside ios and android now. An integration maybe easily made.
+
+* Development update will be still based on weekly.
